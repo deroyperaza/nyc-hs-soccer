@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T11:01:12Z",
+ "generated": "2026-11-28T20:08:41Z",
  "days": 30,
- "visits": 500,
- "pageviews": 2560,
+ "visits": 490,
+ "pageviews": 2430,
  "byDay": [
   {
    "date": "2026-10-29",
-   "visits": 20,
-   "views": 180
+   "visits": 0,
+   "views": 40
   },
   {
    "date": "2026-10-30",
@@ -121,22 +121,22 @@
   },
   {
    "date": "2026-11-28",
-   "visits": 10,
-   "views": 10
+   "visits": 20,
+   "views": 20
   }
  ],
  "topPaths": [
   {
    "path": "/",
-   "views": 540
+   "views": 530
   },
   {
    "path": "/playoffs/boys",
-   "views": 200
+   "views": 170
   },
   {
    "path": "/girls",
-   "views": 120
+   "views": 110
   },
   {
    "path": "/scores/2026-11-07/boys",
@@ -147,7 +147,7 @@
    "views": 90
   },
   {
-   "path": "/standings/boys",
+   "path": "/scores/2026-11-05/boys",
    "views": 60
   },
   {
@@ -159,7 +159,7 @@
    "views": 60
   },
   {
-   "path": "/scores/2026-11-05/boys",
+   "path": "/standings/boys",
    "views": 60
   },
   {
@@ -171,19 +171,7 @@
    "views": 40
   },
   {
-   "path": "/school/laguardia/girls",
-   "views": 40
-  },
-  {
-   "path": "/scores/2026-10-30/boys",
-   "views": 30
-  },
-  {
-   "path": "/scores/2026-11-04/boys",
-   "views": 30
-  },
-  {
-   "path": "/scores/2026-11-03/boys",
+   "path": "/game/511701/boys",
    "views": 30
   },
   {
@@ -191,11 +179,19 @@
    "views": 30
   },
   {
+   "path": "/school/south-bronx/boys",
+   "views": 30
+  },
+  {
    "path": "/school/francis-lewis/boys",
    "views": 30
   },
   {
-   "path": "/game/511701/boys",
+   "path": "/scores/2026-11-03/boys",
+   "views": 30
+  },
+  {
+   "path": "/scores/2026-10-30/boys",
    "views": 30
   },
   {
@@ -203,8 +199,12 @@
    "views": 30
   },
   {
-   "path": "/players/boys",
+   "path": "/scores/2026-11-04/boys",
    "views": 30
+  },
+  {
+   "path": "/teams/boys",
+   "views": 20
   }
  ]
 }
