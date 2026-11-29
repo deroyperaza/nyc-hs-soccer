@@ -1,18 +1,13 @@
 {
- "generated": "2026-11-28T20:08:41Z",
+ "generated": "2026-11-29T09:23:15Z",
  "days": 30,
- "visits": 490,
- "pageviews": 2430,
+ "visits": 480,
+ "pageviews": 2330,
  "byDay": [
   {
-   "date": "2026-10-29",
-   "visits": 0,
-   "views": 40
-  },
-  {
    "date": "2026-10-30",
-   "visits": 20,
-   "views": 80
+   "visits": 0,
+   "views": 10
   },
   {
    "date": "2026-10-31",
@@ -121,14 +116,14 @@
   },
   {
    "date": "2026-11-28",
-   "visits": 20,
-   "views": 20
+   "visits": 30,
+   "views": 30
   }
  ],
  "topPaths": [
   {
    "path": "/",
-   "views": 530
+   "views": 520
   },
   {
    "path": "/playoffs/boys",
@@ -147,15 +142,7 @@
    "views": 90
   },
   {
-   "path": "/scores/2026-11-05/boys",
-   "views": 60
-  },
-  {
    "path": "/scores/2026-11-06/boys",
-   "views": 60
-  },
-  {
-   "path": "/scores/2026-10-31/boys",
    "views": 60
   },
   {
@@ -163,8 +150,16 @@
    "views": 60
   },
   {
+   "path": "/scores/2026-11-05/boys",
+   "views": 50
+  },
+  {
    "path": "/scores/2026-11-09/boys",
    "views": 50
+  },
+  {
+   "path": "/scores/2026-10-31/boys",
+   "views": 40
   },
   {
    "path": "/scores/2026-11-06/girls",
@@ -172,6 +167,18 @@
   },
   {
    "path": "/game/511701/boys",
+   "views": 30
+  },
+  {
+   "path": "/scores/2026-11-03/boys",
+   "views": 30
+  },
+  {
+   "path": "/scores/2026-11-04/boys",
+   "views": 30
+  },
+  {
+   "path": "/school/francis-lewis/boys",
    "views": 30
   },
   {
@@ -183,27 +190,15 @@
    "views": 30
   },
   {
-   "path": "/school/francis-lewis/boys",
-   "views": 30
-  },
-  {
-   "path": "/scores/2026-11-03/boys",
-   "views": 30
-  },
-  {
-   "path": "/scores/2026-10-30/boys",
-   "views": 30
-  },
-  {
    "path": "/scores/2026-11-05/girls",
    "views": 30
   },
   {
-   "path": "/scores/2026-11-04/boys",
-   "views": 30
+   "path": "/game/511708/girls",
+   "views": 20
   },
   {
-   "path": "/teams/boys",
+   "path": "/school/francis-lewis/2018/boys",
    "views": 20
   }
  ]

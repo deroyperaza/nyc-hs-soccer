@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-11-28T20:08:41Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-11-29T09:23:15Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
-| today | 20 | 20 | 
-| yesterday | 0 | 0 |
-| 30 days | 490 | 2430 |
+| today | 0 | 0 | 
+| yesterday | 30 | 30 |
+| 30 days | 480 | 2330 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,8 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-10-29 | 0 | 40 |
-| 2026-10-30 | 20 | 80 |
+| 2026-10-30 | 0 | 10 |
 | 2026-10-31 | 40 | 180 |
 | 2026-11-01 | 10 | 130 |
 | 2026-11-02 | 20 | 180 |
@@ -41,46 +40,46 @@ that is the number that means something.
 | 2026-11-19 | 0 | 50 |
 | 2026-11-20 | 10 | 10 |
 | 2026-11-25 | 0 | 10 |
-| 2026-11-28 | 20 | 20 |
+| 2026-11-28 | 30 | 30 |
 
 ## Most-read pages
 
 | path | views | share |
 |---|---:|---:|
-| / | 530 | 22% |
+| / | 520 | 22% |
 | /playoffs/boys | 170 | 7% |
 | /girls | 110 | 5% |
 | /scores/2026-11-07/boys | 90 | 4% |
 | /playoffs/girls | 90 | 4% |
-| /scores/2026-11-05/boys | 60 | 2% |
-| /scores/2026-11-06/boys | 60 | 2% |
-| /scores/2026-10-31/boys | 60 | 2% |
-| /standings/boys | 60 | 2% |
+| /scores/2026-11-06/boys | 60 | 3% |
+| /standings/boys | 60 | 3% |
+| /scores/2026-11-05/boys | 50 | 2% |
 | /scores/2026-11-09/boys | 50 | 2% |
+| /scores/2026-10-31/boys | 40 | 2% |
 | /scores/2026-11-06/girls | 40 | 2% |
 | /game/511701/boys | 30 | 1% |
+| /scores/2026-11-03/boys | 30 | 1% |
+| /scores/2026-11-04/boys | 30 | 1% |
+| /school/francis-lewis/boys | 30 | 1% |
 | /school/south-bronx/2026/boys | 30 | 1% |
 | /school/south-bronx/boys | 30 | 1% |
-| /school/francis-lewis/boys | 30 | 1% |
-| /scores/2026-11-03/boys | 30 | 1% |
-| /scores/2026-10-30/boys | 30 | 1% |
 | /scores/2026-11-05/girls | 30 | 1% |
-| /scores/2026-11-04/boys | 30 | 1% |
-| /teams/boys | 20 | 1% |
+| /game/511708/girls | 20 | 1% |
+| /school/francis-lewis/2018/boys | 20 | 1% |
 
 ## Where people came from
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 1940 | 80% |
-| (direct) | 440 | 18% |
+| nychssoccer.com | 1850 | 79% |
+| (direct) | 430 | 18% |
 | www.google.com | 50 | 2% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 2370 | 98% |
+| US | 2270 | 97% |
 | CA | 40 | 2% |
 | DE | 10 | 0% |
 | FI | 10 | 0% |
@@ -89,6 +88,6 @@ that is the number that means something.
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 1770 | 73% |
-| desktop | 660 | 27% |
+| mobile | 1670 | 72% |
+| desktop | 660 | 28% |
 
