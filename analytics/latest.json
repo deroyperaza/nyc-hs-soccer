@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:23:15Z",
+ "generated": "2026-11-29T20:36:29Z",
  "days": 30,
  "visits": 480,
  "pageviews": 2330,
@@ -166,6 +166,10 @@
    "views": 40
   },
   {
+   "path": "/scores/2026-11-04/boys",
+   "views": 30
+  },
+  {
    "path": "/game/511701/boys",
    "views": 30
   },
@@ -174,7 +178,7 @@
    "views": 30
   },
   {
-   "path": "/scores/2026-11-04/boys",
+   "path": "/scores/2026-11-05/girls",
    "views": 30
   },
   {
@@ -190,15 +194,11 @@
    "views": 30
   },
   {
-   "path": "/scores/2026-11-05/girls",
-   "views": 30
-  },
-  {
-   "path": "/game/511708/girls",
+   "path": "/players/boys",
    "views": 20
   },
   {
-   "path": "/school/francis-lewis/2018/boys",
+   "path": "/scores/2026-11-04/girls",
    "views": 20
   }
  ]

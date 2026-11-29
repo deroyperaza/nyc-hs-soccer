@@ -1,6 +1,6 @@
 # Traffic
 
-_2026-11-29T09:23:15Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-11-29T20:36:29Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
@@ -57,15 +57,15 @@ that is the number that means something.
 | /scores/2026-11-09/boys | 50 | 2% |
 | /scores/2026-10-31/boys | 40 | 2% |
 | /scores/2026-11-06/girls | 40 | 2% |
+| /scores/2026-11-04/boys | 30 | 1% |
 | /game/511701/boys | 30 | 1% |
 | /scores/2026-11-03/boys | 30 | 1% |
-| /scores/2026-11-04/boys | 30 | 1% |
+| /scores/2026-11-05/girls | 30 | 1% |
 | /school/francis-lewis/boys | 30 | 1% |
 | /school/south-bronx/2026/boys | 30 | 1% |
 | /school/south-bronx/boys | 30 | 1% |
-| /scores/2026-11-05/girls | 30 | 1% |
-| /game/511708/girls | 20 | 1% |
-| /school/francis-lewis/2018/boys | 20 | 1% |
+| /players/boys | 20 | 1% |
+| /scores/2026-11-04/girls | 20 | 1% |
 
 ## Where people came from
 
