@@ -1,4 +1,4 @@
-2026-11-30T01:58:17.929165 UTC
+2026-11-30T11:35:06.499365 UTC
 
 roster pull: SystemExit: REFUSING to write r2027.json: not one of 204 games returned a roster. That is a broken session, not a season without sheets.
 
