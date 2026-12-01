@@ -1,18 +1,13 @@
 {
- "generated": "2026-11-30T11:35:06Z",
+ "generated": "2026-12-01T02:09:15Z",
  "days": 30,
- "visits": 470,
- "pageviews": 2290,
+ "visits": 440,
+ "pageviews": 2130,
  "byDay": [
-  {
-   "date": "2026-10-31",
-   "visits": 30,
-   "views": 150
-  },
   {
    "date": "2026-11-01",
    "visits": 10,
-   "views": 130
+   "views": 120
   },
   {
    "date": "2026-11-02",
@@ -118,11 +113,11 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 520
+   "views": 490
   },
   {
    "path": "/playoffs/boys",
-   "views": 150
+   "views": 120
   },
   {
    "path": "/girls",
@@ -137,20 +132,20 @@
    "views": 80
   },
   {
-   "path": "/scores/2026-11-06/boys",
-   "views": 60
-  },
-  {
    "path": "/standings/boys",
    "views": 60
   },
   {
-   "path": "/scores/2026-11-05/boys",
-   "views": 50
+   "path": "/scores/2026-11-06/boys",
+   "views": 60
   },
   {
    "path": "/scores/2026-11-09/boys",
    "views": 50
+  },
+  {
+   "path": "/scores/2026-11-05/boys",
+   "views": 40
   },
   {
    "path": "/scores/2026-10-31/boys",
@@ -161,11 +156,7 @@
    "views": 40
   },
   {
-   "path": "/game/511701/boys",
-   "views": 30
-  },
-  {
-   "path": "/scores/2026-11-03/boys",
+   "path": "/school/south-bronx/2026/boys",
    "views": 30
   },
   {
@@ -173,27 +164,31 @@
    "views": 30
   },
   {
+   "path": "/game/511701/boys",
+   "views": 30
+  },
+  {
    "path": "/school/francis-lewis/boys",
    "views": 30
   },
   {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 30
-  },
-  {
-   "path": "/school/south-bronx/boys",
-   "views": 30
-  },
-  {
-   "path": "/scores/2026-11-05/girls",
-   "views": 30
+   "path": "/scores/2026-11-04/girls",
+   "views": 20
   },
   {
    "path": "/school/francis-lewis/2018/boys",
    "views": 20
   },
   {
-   "path": "/scores/2026-11-04/girls",
+   "path": "/school/south-bronx/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/stuyvesant/2004/boys",
+   "views": 20
+  },
+  {
+   "path": "/teams/boys",
    "views": 20
   }
  ]

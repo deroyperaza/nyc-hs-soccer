@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-11-30T11:35:06Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-01T02:09:15Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 470 | 2290 |
+| 30 days | 440 | 2130 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,8 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-10-31 | 30 | 150 |
-| 2026-11-01 | 10 | 130 |
+| 2026-11-01 | 10 | 120 |
 | 2026-11-02 | 20 | 180 |
 | 2026-11-03 | 50 | 150 |
 | 2026-11-04 | 50 | 160 |
@@ -45,40 +44,40 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 520 | 23% |
-| /playoffs/boys | 150 | 7% |
+| / | 490 | 23% |
+| /playoffs/boys | 120 | 6% |
 | /girls | 110 | 5% |
 | /scores/2026-11-07/boys | 90 | 4% |
-| /playoffs/girls | 80 | 3% |
-| /scores/2026-11-06/boys | 60 | 3% |
+| /playoffs/girls | 80 | 4% |
 | /standings/boys | 60 | 3% |
-| /scores/2026-11-05/boys | 50 | 2% |
+| /scores/2026-11-06/boys | 60 | 3% |
 | /scores/2026-11-09/boys | 50 | 2% |
+| /scores/2026-11-05/boys | 40 | 2% |
 | /scores/2026-10-31/boys | 40 | 2% |
 | /scores/2026-11-06/girls | 40 | 2% |
-| /game/511701/boys | 30 | 1% |
-| /scores/2026-11-03/boys | 30 | 1% |
-| /scores/2026-11-04/boys | 30 | 1% |
-| /school/francis-lewis/boys | 30 | 1% |
 | /school/south-bronx/2026/boys | 30 | 1% |
-| /school/south-bronx/boys | 30 | 1% |
-| /scores/2026-11-05/girls | 30 | 1% |
-| /school/francis-lewis/2018/boys | 20 | 1% |
+| /scores/2026-11-04/boys | 30 | 1% |
+| /game/511701/boys | 30 | 1% |
+| /school/francis-lewis/boys | 30 | 1% |
 | /scores/2026-11-04/girls | 20 | 1% |
+| /school/francis-lewis/2018/boys | 20 | 1% |
+| /school/south-bronx/boys | 20 | 1% |
+| /school/stuyvesant/2004/boys | 20 | 1% |
+| /teams/boys | 20 | 1% |
 
 ## Where people came from
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 1820 | 79% |
-| (direct) | 420 | 18% |
+| nychssoccer.com | 1690 | 79% |
+| (direct) | 390 | 18% |
 | www.google.com | 50 | 2% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 2230 | 97% |
+| US | 2070 | 97% |
 | CA | 40 | 2% |
 | DE | 10 | 0% |
 | FI | 10 | 0% |
@@ -87,6 +86,6 @@ that is the number that means something.
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 1630 | 71% |
-| desktop | 660 | 29% |
+| mobile | 1500 | 70% |
+| desktop | 630 | 30% |
 
