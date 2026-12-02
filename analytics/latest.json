@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-01T09:26:25Z",
+ "generated": "2026-12-02T10:58:39Z",
  "days": 30,
  "visits": 440,
- "pageviews": 2110,
+ "pageviews": 1970,
  "byDay": [
-  {
-   "date": "2026-11-01",
-   "visits": 10,
-   "views": 100
-  },
   {
    "date": "2026-11-02",
    "visits": 20,
-   "views": 180
+   "views": 130
   },
   {
    "date": "2026-11-03",
@@ -108,6 +103,11 @@
    "date": "2026-11-28",
    "visits": 30,
    "views": 30
+  },
+  {
+   "date": "2026-12-01",
+   "visits": 10,
+   "views": 10
   }
  ],
  "topPaths": [
@@ -117,11 +117,11 @@
   },
   {
    "path": "/playoffs/boys",
-   "views": 120
+   "views": 110
   },
   {
    "path": "/girls",
-   "views": 110
+   "views": 100
   },
   {
    "path": "/scores/2026-11-07/boys",
@@ -132,10 +132,6 @@
    "views": 80
   },
   {
-   "path": "/standings/boys",
-   "views": 60
-  },
-  {
    "path": "/scores/2026-11-06/boys",
    "views": 60
   },
@@ -144,19 +140,15 @@
    "views": 50
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 40
-  },
-  {
-   "path": "/game/511701/boys",
-   "views": 30
+   "path": "/standings/boys",
+   "views": 50
   },
   {
    "path": "/school/francis-lewis/boys",
    "views": 30
   },
   {
-   "path": "/scores/2026-11-04/boys",
+   "path": "/game/511701/boys",
    "views": 30
   },
   {
@@ -168,7 +160,11 @@
    "views": 30
   },
   {
-   "path": "/scores/2026-11-05/boys",
+   "path": "/scores/2026-11-04/boys",
+   "views": 30
+  },
+  {
+   "path": "/scores/2026-10-31/boys",
    "views": 30
   },
   {
@@ -176,7 +172,11 @@
    "views": 20
   },
   {
-   "path": "/school/south-bronx/boys",
+   "path": "/school/stuyvesant/2004/boys",
+   "views": 20
+  },
+  {
+   "path": "/scores/2026-11-05/boys",
    "views": 20
   },
   {
@@ -184,11 +184,11 @@
    "views": 20
   },
   {
-   "path": "/school/eleanor-roosevelt/boys",
+   "path": "/scores/2026-11-05/girls",
    "views": 20
   },
   {
-   "path": "/school/stuyvesant/2004/boys",
+   "path": "/game/511708/girls",
    "views": 20
   }
  ]
