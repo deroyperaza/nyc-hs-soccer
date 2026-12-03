@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-02T10:58:39Z",
+ "generated": "2026-12-03T15:08:49Z",
  "days": 30,
- "visits": 440,
- "pageviews": 1970,
+ "visits": 400,
+ "pageviews": 1830,
  "byDay": [
   {
-   "date": "2026-11-02",
-   "visits": 20,
-   "views": 130
-  },
-  {
    "date": "2026-11-03",
-   "visits": 50,
-   "views": 150
+   "visits": 10,
+   "views": 60
   },
   {
    "date": "2026-11-04",
@@ -108,40 +103,49 @@
    "date": "2026-12-01",
    "visits": 10,
    "views": 10
+  },
+  {
+   "date": "2026-12-03",
+   "visits": 20,
+   "views": 80
   }
  ],
  "topPaths": [
   {
    "path": "/",
-   "views": 490
+   "views": 420
   },
   {
    "path": "/playoffs/boys",
    "views": 110
   },
   {
-   "path": "/girls",
-   "views": 100
-  },
-  {
    "path": "/scores/2026-11-07/boys",
    "views": 90
   },
   {
-   "path": "/playoffs/girls",
+   "path": "/girls",
    "views": 80
-  },
-  {
-   "path": "/scores/2026-11-06/boys",
-   "views": 60
   },
   {
    "path": "/scores/2026-11-09/boys",
    "views": 50
   },
   {
+   "path": "/scores/2026-11-06/boys",
+   "views": 50
+  },
+  {
+   "path": "/playoffs/girls",
+   "views": 50
+  },
+  {
    "path": "/standings/boys",
    "views": 50
+  },
+  {
+   "path": "/scores/2026-10-31/boys",
+   "views": 40
   },
   {
    "path": "/school/francis-lewis/boys",
@@ -156,15 +160,11 @@
    "views": 30
   },
   {
-   "path": "/scores/2026-11-06/girls",
-   "views": 30
-  },
-  {
    "path": "/scores/2026-11-04/boys",
    "views": 30
   },
   {
-   "path": "/scores/2026-10-31/boys",
+   "path": "/school/south-bronx/boys",
    "views": 30
   },
   {
@@ -172,24 +172,24 @@
    "views": 20
   },
   {
+   "path": "/game/511708/girls",
+   "views": 20
+  },
+  {
    "path": "/school/stuyvesant/2004/boys",
    "views": 20
   },
   {
-   "path": "/scores/2026-11-05/boys",
+   "path": "/school/eleanor-roosevelt/boys",
    "views": 20
   },
   {
-   "path": "/scores/2026-11-04/girls",
-   "views": 20
+   "path": "/game/511669/boys",
+   "views": 10
   },
   {
-   "path": "/scores/2026-11-05/girls",
-   "views": 20
-  },
-  {
-   "path": "/game/511708/girls",
-   "views": 20
+   "path": "/player/fernando-velazquez-south-bronx/boys",
+   "views": 10
   }
  ]
 }
