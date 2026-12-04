@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T10:28:35Z",
+ "generated": "2026-12-04T20:55:45Z",
  "days": 30,
- "visits": 380,
- "pageviews": 1720,
+ "visits": 360,
+ "pageviews": 1670,
  "byDay": [
   {
    "date": "2026-11-04",
-   "visits": 40,
-   "views": 110
+   "visits": 20,
+   "views": 60
   },
   {
    "date": "2026-11-05",
@@ -108,19 +108,19 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 400
+   "views": 380
   },
   {
    "path": "/scores/2026-11-07/boys",
    "views": 80
   },
   {
-   "path": "/playoffs/boys",
+   "path": "/girls",
    "views": 80
   },
   {
-   "path": "/girls",
-   "views": 80
+   "path": "/playoffs/boys",
+   "views": 60
   },
   {
    "path": "/scores/2026-11-06/boys",
@@ -143,11 +143,11 @@
    "views": 40
   },
   {
-   "path": "/scores/2026-11-04/boys",
+   "path": "/game/511701/boys",
    "views": 30
   },
   {
-   "path": "/game/511701/boys",
+   "path": "/scores/2026-11-04/boys",
    "views": 30
   },
   {
@@ -159,11 +159,11 @@
    "views": 30
   },
   {
-   "path": "/school/francis-lewis/boys",
+   "path": "/school/eleanor-roosevelt/boys",
    "views": 20
   },
   {
-   "path": "/school/eleanor-roosevelt/boys",
+   "path": "/school/stuyvesant/2004/boys",
    "views": 20
   },
   {
@@ -175,7 +175,7 @@
    "views": 20
   },
   {
-   "path": "/school/stuyvesant/2004/boys",
+   "path": "/school/francis-lewis/boys",
    "views": 20
   },
   {
@@ -183,7 +183,7 @@
    "views": 10
   },
   {
-   "path": "/game/511669/boys",
+   "path": "/school/brooklyn-tech/2026/boys",
    "views": 10
   }
  ]
