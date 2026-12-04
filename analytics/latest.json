@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-03T15:08:49Z",
+ "generated": "2026-12-04T10:28:35Z",
  "days": 30,
- "visits": 400,
- "pageviews": 1830,
+ "visits": 380,
+ "pageviews": 1720,
  "byDay": [
   {
-   "date": "2026-11-03",
-   "visits": 10,
-   "views": 60
-  },
-  {
    "date": "2026-11-04",
-   "visits": 50,
-   "views": 160
+   "visits": 40,
+   "views": 110
   },
   {
    "date": "2026-11-05",
@@ -113,30 +108,22 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 420
-  },
-  {
-   "path": "/playoffs/boys",
-   "views": 110
+   "views": 400
   },
   {
    "path": "/scores/2026-11-07/boys",
-   "views": 90
+   "views": 80
+  },
+  {
+   "path": "/playoffs/boys",
+   "views": 80
   },
   {
    "path": "/girls",
    "views": 80
   },
   {
-   "path": "/scores/2026-11-09/boys",
-   "views": 50
-  },
-  {
    "path": "/scores/2026-11-06/boys",
-   "views": 50
-  },
-  {
-   "path": "/playoffs/girls",
    "views": 50
   },
   {
@@ -144,11 +131,19 @@
    "views": 50
   },
   {
+   "path": "/scores/2026-11-09/boys",
+   "views": 50
+  },
+  {
+   "path": "/playoffs/girls",
+   "views": 50
+  },
+  {
    "path": "/scores/2026-10-31/boys",
    "views": 40
   },
   {
-   "path": "/school/francis-lewis/boys",
+   "path": "/scores/2026-11-04/boys",
    "views": 30
   },
   {
@@ -156,16 +151,20 @@
    "views": 30
   },
   {
+   "path": "/school/south-bronx/boys",
+   "views": 30
+  },
+  {
    "path": "/school/south-bronx/2026/boys",
    "views": 30
   },
   {
-   "path": "/scores/2026-11-04/boys",
-   "views": 30
+   "path": "/school/francis-lewis/boys",
+   "views": 20
   },
   {
-   "path": "/school/south-bronx/boys",
-   "views": 30
+   "path": "/school/eleanor-roosevelt/boys",
+   "views": 20
   },
   {
    "path": "/school/francis-lewis/2018/boys",
@@ -180,15 +179,11 @@
    "views": 20
   },
   {
-   "path": "/school/eleanor-roosevelt/boys",
-   "views": 20
-  },
-  {
-   "path": "/game/511669/boys",
+   "path": "/player/fernando-velazquez-south-bronx/boys",
    "views": 10
   },
   {
-   "path": "/player/fernando-velazquez-south-bronx/boys",
+   "path": "/game/511669/boys",
    "views": 10
   }
  ]
