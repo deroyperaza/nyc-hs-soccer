@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-04T20:55:45Z",
+ "generated": "2026-12-05T11:08:51Z",
  "days": 30,
- "visits": 360,
- "pageviews": 1670,
+ "visits": 330,
+ "pageviews": 1560,
  "byDay": [
   {
-   "date": "2026-11-04",
-   "visits": 20,
-   "views": 60
-  },
-  {
    "date": "2026-11-05",
-   "visits": 70,
-   "views": 300
+   "visits": 40,
+   "views": 200
   },
   {
    "date": "2026-11-06",
@@ -103,27 +98,29 @@
    "date": "2026-12-03",
    "visits": 20,
    "views": 80
+  },
+  {
+   "date": "2026-12-04",
+   "visits": 10,
+   "views": 10
+  },
+  {
+   "date": "2026-12-05",
+   "visits": 10,
+   "views": 40
   }
  ],
  "topPaths": [
   {
    "path": "/",
-   "views": 380
+   "views": 360
   },
   {
    "path": "/scores/2026-11-07/boys",
    "views": 80
   },
   {
-   "path": "/girls",
-   "views": 80
-  },
-  {
-   "path": "/playoffs/boys",
-   "views": 60
-  },
-  {
-   "path": "/scores/2026-11-06/boys",
+   "path": "/scores/2026-11-09/boys",
    "views": 50
   },
   {
@@ -131,12 +128,28 @@
    "views": 50
   },
   {
-   "path": "/scores/2026-11-09/boys",
+   "path": "/school/south-bronx/boys",
+   "views": 50
+  },
+  {
+   "path": "/girls",
+   "views": 50
+  },
+  {
+   "path": "/playoffs/boys",
    "views": 50
   },
   {
    "path": "/playoffs/girls",
-   "views": 50
+   "views": 40
+  },
+  {
+   "path": "/school/south-bronx/2026/boys",
+   "views": 40
+  },
+  {
+   "path": "/scores/2026-11-06/boys",
+   "views": 40
   },
   {
    "path": "/scores/2026-10-31/boys",
@@ -147,26 +160,6 @@
    "views": 30
   },
   {
-   "path": "/scores/2026-11-04/boys",
-   "views": 30
-  },
-  {
-   "path": "/school/south-bronx/boys",
-   "views": 30
-  },
-  {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 30
-  },
-  {
-   "path": "/school/eleanor-roosevelt/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/stuyvesant/2004/boys",
-   "views": 20
-  },
-  {
    "path": "/school/francis-lewis/2018/boys",
    "views": 20
   },
@@ -175,15 +168,27 @@
    "views": 20
   },
   {
+   "path": "/school/stuyvesant/2004/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/eleanor-roosevelt/boys",
+   "views": 20
+  },
+  {
    "path": "/school/francis-lewis/boys",
    "views": 20
   },
   {
-   "path": "/player/fernando-velazquez-south-bronx/boys",
+   "path": "/player/salifu-suleman-ten-south-bronx/boys",
    "views": 10
   },
   {
-   "path": "/school/brooklyn-tech/2026/boys",
+   "path": "/game/511695/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/h-e-r-o-high/2026/boys",
    "views": 10
   }
  ]

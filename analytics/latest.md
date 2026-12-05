@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-04T20:55:45Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-05T11:08:51Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
-| today | 0 | 0 | 
-| yesterday | 20 | 80 |
-| 30 days | 360 | 1670 |
+| today | 10 | 40 | 
+| yesterday | 10 | 10 |
+| 30 days | 330 | 1560 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,8 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-04 | 20 | 60 |
-| 2026-11-05 | 70 | 300 |
+| 2026-11-05 | 40 | 200 |
 | 2026-11-06 | 0 | 140 |
 | 2026-11-07 | 40 | 160 |
 | 2026-11-08 | 20 | 50 |
@@ -38,52 +37,54 @@ that is the number that means something.
 | 2026-11-28 | 30 | 30 |
 | 2026-12-01 | 10 | 10 |
 | 2026-12-03 | 20 | 80 |
+| 2026-12-04 | 10 | 10 |
+| 2026-12-05 | 10 | 40 |
 
 ## Most-read pages
 
 | path | views | share |
 |---|---:|---:|
-| / | 380 | 23% |
+| / | 360 | 23% |
 | /scores/2026-11-07/boys | 80 | 5% |
-| /girls | 80 | 5% |
-| /playoffs/boys | 60 | 4% |
-| /scores/2026-11-06/boys | 50 | 3% |
-| /standings/boys | 50 | 3% |
 | /scores/2026-11-09/boys | 50 | 3% |
-| /playoffs/girls | 50 | 3% |
-| /scores/2026-10-31/boys | 40 | 2% |
+| /standings/boys | 50 | 3% |
+| /school/south-bronx/boys | 50 | 3% |
+| /girls | 50 | 3% |
+| /playoffs/boys | 50 | 3% |
+| /playoffs/girls | 40 | 3% |
+| /school/south-bronx/2026/boys | 40 | 3% |
+| /scores/2026-11-06/boys | 40 | 3% |
+| /scores/2026-10-31/boys | 40 | 3% |
 | /game/511701/boys | 30 | 2% |
-| /scores/2026-11-04/boys | 30 | 2% |
-| /school/south-bronx/boys | 30 | 2% |
-| /school/south-bronx/2026/boys | 30 | 2% |
-| /school/eleanor-roosevelt/boys | 20 | 1% |
-| /school/stuyvesant/2004/boys | 20 | 1% |
 | /school/francis-lewis/2018/boys | 20 | 1% |
 | /game/511708/girls | 20 | 1% |
+| /school/stuyvesant/2004/boys | 20 | 1% |
+| /school/eleanor-roosevelt/boys | 20 | 1% |
 | /school/francis-lewis/boys | 20 | 1% |
-| /player/fernando-velazquez-south-bronx/boys | 10 | 1% |
-| /school/brooklyn-tech/2026/boys | 10 | 1% |
+| /player/salifu-suleman-ten-south-bronx/boys | 10 | 1% |
+| /game/511695/boys | 10 | 1% |
+| /school/h-e-r-o-high/2026/boys | 10 | 1% |
 
 ## Where people came from
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 1310 | 78% |
-| (direct) | 310 | 19% |
-| www.google.com | 50 | 3% |
+| nychssoccer.com | 1230 | 79% |
+| (direct) | 290 | 19% |
+| www.google.com | 40 | 3% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 1620 | 97% |
-| CA | 40 | 2% |
+| US | 1510 | 97% |
+| CA | 40 | 3% |
 | DE | 10 | 1% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 1160 | 69% |
-| desktop | 510 | 31% |
+| mobile | 1080 | 69% |
+| desktop | 480 | 31% |
 
