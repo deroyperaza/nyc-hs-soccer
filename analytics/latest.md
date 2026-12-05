@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-05T11:08:51Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-05T20:33:47Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 10 | 40 | 
 | yesterday | 10 | 10 |
-| 30 days | 330 | 1560 |
+| 30 days | 320 | 1520 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-05 | 40 | 200 |
+| 2026-11-05 | 30 | 160 |
 | 2026-11-06 | 0 | 140 |
 | 2026-11-07 | 40 | 160 |
 | 2026-11-08 | 20 | 50 |
@@ -44,23 +44,23 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 360 | 23% |
-| /scores/2026-11-07/boys | 80 | 5% |
+| / | 360 | 24% |
+| /scores/2026-11-07/boys | 70 | 5% |
 | /scores/2026-11-09/boys | 50 | 3% |
 | /standings/boys | 50 | 3% |
 | /school/south-bronx/boys | 50 | 3% |
-| /girls | 50 | 3% |
 | /playoffs/boys | 50 | 3% |
 | /playoffs/girls | 40 | 3% |
 | /school/south-bronx/2026/boys | 40 | 3% |
-| /scores/2026-11-06/boys | 40 | 3% |
 | /scores/2026-10-31/boys | 40 | 3% |
+| /girls | 40 | 3% |
+| /scores/2026-11-06/boys | 30 | 2% |
 | /game/511701/boys | 30 | 2% |
 | /school/francis-lewis/2018/boys | 20 | 1% |
+| /school/francis-lewis/boys | 20 | 1% |
 | /game/511708/girls | 20 | 1% |
 | /school/stuyvesant/2004/boys | 20 | 1% |
 | /school/eleanor-roosevelt/boys | 20 | 1% |
-| /school/francis-lewis/boys | 20 | 1% |
 | /player/salifu-suleman-ten-south-bronx/boys | 10 | 1% |
 | /game/511695/boys | 10 | 1% |
 | /school/h-e-r-o-high/2026/boys | 10 | 1% |
@@ -69,22 +69,21 @@ that is the number that means something.
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 1230 | 79% |
-| (direct) | 290 | 19% |
+| nychssoccer.com | 1200 | 79% |
+| (direct) | 280 | 18% |
 | www.google.com | 40 | 3% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 1510 | 97% |
-| CA | 40 | 3% |
+| US | 1510 | 99% |
 | DE | 10 | 1% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 1080 | 69% |
-| desktop | 480 | 31% |
+| mobile | 1040 | 68% |
+| desktop | 480 | 32% |
 
