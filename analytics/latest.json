@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-05T20:33:47Z",
+ "generated": "2026-12-06T09:34:41Z",
  "days": 30,
- "visits": 320,
- "pageviews": 1520,
+ "visits": 290,
+ "pageviews": 1260,
  "byDay": [
-  {
-   "date": "2026-11-05",
-   "visits": 30,
-   "views": 160
-  },
   {
    "date": "2026-11-06",
    "visits": 0,
-   "views": 140
+   "views": 40
   },
   {
    "date": "2026-11-07",
@@ -113,63 +108,31 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 360
+   "views": 320
   },
   {
    "path": "/scores/2026-11-07/boys",
-   "views": 70
-  },
-  {
-   "path": "/scores/2026-11-09/boys",
-   "views": 50
-  },
-  {
-   "path": "/standings/boys",
-   "views": 50
+   "views": 60
   },
   {
    "path": "/school/south-bronx/boys",
    "views": 50
   },
   {
-   "path": "/playoffs/boys",
-   "views": 50
-  },
-  {
-   "path": "/playoffs/girls",
+   "path": "/standings/boys",
    "views": 40
   },
   {
-   "path": "/school/south-bronx/2026/boys",
+   "path": "/scores/2026-11-09/boys",
+   "views": 40
+  },
+  {
+   "path": "/playoffs/boys",
    "views": 40
   },
   {
    "path": "/scores/2026-10-31/boys",
    "views": 40
-  },
-  {
-   "path": "/girls",
-   "views": 40
-  },
-  {
-   "path": "/scores/2026-11-06/boys",
-   "views": 30
-  },
-  {
-   "path": "/game/511701/boys",
-   "views": 30
-  },
-  {
-   "path": "/school/francis-lewis/2018/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/francis-lewis/boys",
-   "views": 20
-  },
-  {
-   "path": "/game/511708/girls",
-   "views": 20
   },
   {
    "path": "/school/stuyvesant/2004/boys",
@@ -180,15 +143,47 @@
    "views": 20
   },
   {
-   "path": "/player/salifu-suleman-ten-south-bronx/boys",
-   "views": 10
+   "path": "/school/francis-lewis/boys",
+   "views": 20
   },
   {
-   "path": "/game/511695/boys",
-   "views": 10
+   "path": "/girls",
+   "views": 20
+  },
+  {
+   "path": "/scores/2026-11-06/boys",
+   "views": 20
+  },
+  {
+   "path": "/game/511708/girls",
+   "views": 20
+  },
+  {
+   "path": "/school/south-bronx/2026/boys",
+   "views": 20
+  },
+  {
+   "path": "/playoffs/girls",
+   "views": 20
+  },
+  {
+   "path": "/game/511701/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/francis-lewis/2018/boys",
+   "views": 20
   },
   {
    "path": "/school/h-e-r-o-high/2026/boys",
+   "views": 10
+  },
+  {
+   "path": "/player/gibrill-conteh-south-bronx/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/lab-museum/boys",
    "views": 10
   }
  ]
