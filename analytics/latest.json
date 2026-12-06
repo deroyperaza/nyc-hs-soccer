@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-06T09:34:41Z",
+ "generated": "2026-12-06T20:36:14Z",
  "days": 30,
  "visits": 290,
- "pageviews": 1260,
+ "pageviews": 1220,
  "byDay": [
-  {
-   "date": "2026-11-06",
-   "visits": 0,
-   "views": 40
-  },
   {
    "date": "2026-11-07",
    "visits": 40,
@@ -111,20 +106,12 @@
    "views": 320
   },
   {
-   "path": "/scores/2026-11-07/boys",
-   "views": 60
-  },
-  {
    "path": "/school/south-bronx/boys",
    "views": 50
   },
   {
-   "path": "/standings/boys",
-   "views": 40
-  },
-  {
-   "path": "/scores/2026-11-09/boys",
-   "views": 40
+   "path": "/scores/2026-11-07/boys",
+   "views": 50
   },
   {
    "path": "/playoffs/boys",
@@ -133,6 +120,14 @@
   {
    "path": "/scores/2026-10-31/boys",
    "views": 40
+  },
+  {
+   "path": "/standings/boys",
+   "views": 30
+  },
+  {
+   "path": "/scores/2026-11-09/boys",
+   "views": 30
   },
   {
    "path": "/school/stuyvesant/2004/boys",
@@ -179,11 +174,11 @@
    "views": 10
   },
   {
-   "path": "/player/gibrill-conteh-south-bronx/boys",
+   "path": "/school/martin-l-king/2020/boys",
    "views": 10
   },
   {
-   "path": "/school/lab-museum/boys",
+   "path": "/school/brooklyn-tech/2026/boys",
    "views": 10
   }
  ]
