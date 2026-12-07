@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-06T20:36:14Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-07T10:51:50Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
-| yesterday | 10 | 40 |
-| 30 days | 290 | 1220 |
+| yesterday | 0 | 10 |
+| 30 days | 280 | 1220 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-07 | 40 | 160 |
+| 2026-11-07 | 30 | 150 |
 | 2026-11-08 | 20 | 50 |
 | 2026-11-09 | 30 | 210 |
 | 2026-11-10 | 20 | 30 |
@@ -37,17 +37,18 @@ that is the number that means something.
 | 2026-12-03 | 20 | 80 |
 | 2026-12-04 | 10 | 10 |
 | 2026-12-05 | 10 | 40 |
+| 2026-12-06 | 0 | 10 |
 
 ## Most-read pages
 
 | path | views | share |
 |---|---:|---:|
-| / | 320 | 26% |
+| / | 310 | 25% |
 | /school/south-bronx/boys | 50 | 4% |
 | /scores/2026-11-07/boys | 50 | 4% |
+| /standings/boys | 40 | 3% |
 | /playoffs/boys | 40 | 3% |
 | /scores/2026-10-31/boys | 40 | 3% |
-| /standings/boys | 30 | 2% |
 | /scores/2026-11-09/boys | 30 | 2% |
 | /school/stuyvesant/2004/boys | 20 | 2% |
 | /school/eleanor-roosevelt/boys | 20 | 2% |
@@ -67,8 +68,8 @@ that is the number that means something.
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 930 | 76% |
-| (direct) | 250 | 20% |
+| nychssoccer.com | 940 | 77% |
+| (direct) | 240 | 20% |
 | www.google.com | 40 | 3% |
 
 ## Countries
@@ -82,6 +83,6 @@ that is the number that means something.
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 770 | 63% |
-| desktop | 450 | 37% |
+| mobile | 760 | 62% |
+| desktop | 460 | 38% |
 
