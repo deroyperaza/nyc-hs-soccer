@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-07T10:51:50Z",
+ "generated": "2026-12-08T02:06:41Z",
  "days": 30,
- "visits": 280,
- "pageviews": 1220,
+ "visits": 250,
+ "pageviews": 1070,
  "byDay": [
-  {
-   "date": "2026-11-07",
-   "visits": 30,
-   "views": 150
-  },
   {
    "date": "2026-11-08",
    "visits": 20,
@@ -108,7 +103,7 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 310
+   "views": 280
   },
   {
    "path": "/school/south-bronx/boys",
@@ -119,7 +114,7 @@
    "views": 50
   },
   {
-   "path": "/standings/boys",
+   "path": "/scores/2026-10-31/boys",
    "views": 40
   },
   {
@@ -127,27 +122,15 @@
    "views": 40
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 40
-  },
-  {
-   "path": "/scores/2026-11-09/boys",
+   "path": "/standings/boys",
    "views": 30
   },
   {
+   "path": "/school/south-bronx/2026/boys",
+   "views": 20
+  },
+  {
    "path": "/school/stuyvesant/2004/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/eleanor-roosevelt/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/francis-lewis/boys",
-   "views": 20
-  },
-  {
-   "path": "/girls",
    "views": 20
   },
   {
@@ -155,15 +138,7 @@
    "views": 20
   },
   {
-   "path": "/game/511708/girls",
-   "views": 20
-  },
-  {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 20
-  },
-  {
-   "path": "/playoffs/girls",
+   "path": "/school/francis-lewis/2018/boys",
    "views": 20
   },
   {
@@ -171,11 +146,27 @@
    "views": 20
   },
   {
-   "path": "/school/francis-lewis/2018/boys",
+   "path": "/school/eleanor-roosevelt/boys",
    "views": 20
   },
   {
+   "path": "/scores/2026-11-09/boys",
+   "views": 20
+  },
+  {
+   "path": "/player/salifu-suleman-ten-south-bronx/boys",
+   "views": 10
+  },
+  {
+   "path": "/game/511116/boys",
+   "views": 10
+  },
+  {
    "path": "/school/h-e-r-o-high/2026/boys",
+   "views": 10
+  },
+  {
+   "path": "/player/gibrill-conteh-south-bronx/boys",
    "views": 10
   },
   {
@@ -183,7 +174,11 @@
    "views": 10
   },
   {
-   "path": "/school/brooklyn-tech/2026/boys",
+   "path": "/scores/2026-11-15/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/francis-lewis/2020/boys",
    "views": 10
   }
  ]
