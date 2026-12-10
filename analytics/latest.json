@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-08T23:37:54Z",
+ "generated": "2026-12-10T03:08:24Z",
  "days": 30,
- "visits": 250,
- "pageviews": 1050,
+ "visits": 220,
+ "pageviews": 840,
  "byDay": [
-  {
-   "date": "2026-11-09",
-   "visits": 30,
-   "views": 210
-  },
   {
    "date": "2026-11-10",
    "visits": 20,
@@ -103,38 +98,26 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 260
+   "views": 190
   },
   {
    "path": "/school/south-bronx/boys",
    "views": 50
   },
   {
-   "path": "/scores/2026-11-07/boys",
-   "views": 50
-  },
-  {
-   "path": "/playoffs/boys",
-   "views": 40
-  },
-  {
    "path": "/scores/2026-10-31/boys",
-   "views": 40
-  },
-  {
-   "path": "/standings/boys",
    "views": 30
   },
   {
-   "path": "/school/eleanor-roosevelt/boys",
+   "path": "/playoffs/boys",
+   "views": 30
+  },
+  {
+   "path": "/scores/2026-11-07/boys",
    "views": 20
   },
   {
-   "path": "/teams/boys",
-   "views": 20
-  },
-  {
-   "path": "/scores/2026-11-06/boys",
+   "path": "/school/south-bronx/2026/boys",
    "views": 20
   },
   {
@@ -146,23 +129,27 @@
    "views": 20
   },
   {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 20
-  },
-  {
    "path": "/game/511701/boys",
    "views": 20
   },
   {
-   "path": "/school/martin-l-king/2020/boys",
-   "views": 10
+   "path": "/school/eleanor-roosevelt/boys",
+   "views": 20
   },
   {
-   "path": "/school/h-e-r-o-high/2026/boys",
-   "views": 10
+   "path": "/teams/boys",
+   "views": 20
+  },
+  {
+   "path": "/standings/boys",
+   "views": 20
   },
   {
    "path": "/player/salifu-suleman-ten-south-bronx/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/martin-l-king/2020/boys",
    "views": 10
   },
   {
@@ -174,11 +161,19 @@
    "views": 10
   },
   {
-   "path": "/scores/2026-11-15/boys",
+   "path": "/scores/2026-10-12/boys",
    "views": 10
   },
   {
-   "path": "/player/gibrill-conteh-south-bronx/boys",
+   "path": "/school/h-e-r-o-high/2026/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/francis-lewis/2020/boys",
+   "views": 10
+  },
+  {
+   "path": "/scores/2026-11-15/boys",
    "views": 10
   }
  ]
