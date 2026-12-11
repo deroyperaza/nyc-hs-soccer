@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-10T03:08:24Z",
+ "generated": "2026-12-11T05:57:15Z",
  "days": 30,
- "visits": 220,
- "pageviews": 840,
+ "visits": 180,
+ "pageviews": 770,
  "byDay": [
   {
-   "date": "2026-11-10",
-   "visits": 20,
-   "views": 30
-  },
-  {
    "date": "2026-11-11",
-   "visits": 20,
-   "views": 80
+   "visits": 0,
+   "views": 40
   },
   {
    "date": "2026-11-13",
@@ -98,43 +93,19 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 190
+   "views": 160
   },
   {
    "path": "/school/south-bronx/boys",
    "views": 50
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 30
-  },
-  {
    "path": "/playoffs/boys",
    "views": 30
   },
   {
-   "path": "/scores/2026-11-07/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/stuyvesant/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/francis-lewis/2018/boys",
-   "views": 20
-  },
-  {
-   "path": "/game/511701/boys",
-   "views": 20
-  },
-  {
-   "path": "/school/eleanor-roosevelt/boys",
-   "views": 20
+   "path": "/scores/2026-10-31/boys",
+   "views": 30
   },
   {
    "path": "/teams/boys",
@@ -145,27 +116,39 @@
    "views": 20
   },
   {
-   "path": "/player/salifu-suleman-ten-south-bronx/boys",
-   "views": 10
+   "path": "/school/south-bronx/2026/boys",
+   "views": 20
+  },
+  {
+   "path": "/scores/2026-11-07/boys",
+   "views": 20
+  },
+  {
+   "path": "/game/511701/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/francis-lewis/2018/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/stuyvesant/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/eleanor-roosevelt/boys",
+   "views": 20
   },
   {
    "path": "/school/martin-l-king/2020/boys",
    "views": 10
   },
   {
-   "path": "/school/brooklyn-tech/2026/boys",
+   "path": "/player/gibrill-conteh-south-bronx/boys",
    "views": 10
   },
   {
-   "path": "/game/511116/boys",
-   "views": 10
-  },
-  {
-   "path": "/scores/2026-10-12/boys",
-   "views": 10
-  },
-  {
-   "path": "/school/h-e-r-o-high/2026/boys",
+   "path": "/scores/2026-11-15/boys",
    "views": 10
   },
   {
@@ -173,7 +156,19 @@
    "views": 10
   },
   {
-   "path": "/scores/2026-11-15/boys",
+   "path": "/game/511116/boys",
+   "views": 10
+  },
+  {
+   "path": "/player/blessed-eshun-south-bronx/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/h-e-r-o-high/2026/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/brooklyn-tech/2026/boys",
    "views": 10
   }
  ]
