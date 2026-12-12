@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-11T05:57:15Z",
+ "generated": "2026-12-12T05:57:36Z",
  "days": 30,
  "visits": 180,
- "pageviews": 770,
+ "pageviews": 730,
  "byDay": [
-  {
-   "date": "2026-11-11",
-   "visits": 0,
-   "views": 40
-  },
   {
    "date": "2026-11-13",
    "visits": 10,
@@ -100,31 +95,15 @@
    "views": 50
   },
   {
-   "path": "/playoffs/boys",
-   "views": 30
-  },
-  {
    "path": "/scores/2026-10-31/boys",
    "views": 30
   },
   {
-   "path": "/teams/boys",
-   "views": 20
-  },
-  {
-   "path": "/standings/boys",
-   "views": 20
+   "path": "/playoffs/boys",
+   "views": 30
   },
   {
    "path": "/school/south-bronx/2026/boys",
-   "views": 20
-  },
-  {
-   "path": "/scores/2026-11-07/boys",
-   "views": 20
-  },
-  {
-   "path": "/game/511701/boys",
    "views": 20
   },
   {
@@ -132,11 +111,19 @@
    "views": 20
   },
   {
+   "path": "/game/511701/boys",
+   "views": 20
+  },
+  {
+   "path": "/scores/2026-11-07/boys",
+   "views": 20
+  },
+  {
    "path": "/school/stuyvesant/boys",
    "views": 20
   },
   {
-   "path": "/school/eleanor-roosevelt/boys",
+   "path": "/standings/boys",
    "views": 20
   },
   {
@@ -156,7 +143,15 @@
    "views": 10
   },
   {
+   "path": "/school/francis-lewis/2017/girls",
+   "views": 10
+  },
+  {
    "path": "/game/511116/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/brooklyn-tech/2026/boys",
    "views": 10
   },
   {
@@ -164,11 +159,11 @@
    "views": 10
   },
   {
-   "path": "/school/h-e-r-o-high/2026/boys",
+   "path": "/scores/2026-11-09/boys",
    "views": 10
   },
   {
-   "path": "/school/brooklyn-tech/2026/boys",
+   "path": "/school/martin-l-king/2019/boys",
    "views": 10
   }
  ]
