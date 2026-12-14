@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-13T04:30:59Z",
+ "generated": "2026-12-14T03:50:23Z",
  "days": 30,
- "visits": 180,
- "pageviews": 730,
+ "visits": 170,
+ "pageviews": 650,
  "byDay": [
-  {
-   "date": "2026-11-13",
-   "visits": 10,
-   "views": 30
-  },
   {
    "date": "2026-11-14",
    "visits": 0,
-   "views": 270
+   "views": 220
   },
   {
    "date": "2026-11-15",
@@ -88,34 +83,22 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 160
+   "views": 150
   },
   {
    "path": "/school/south-bronx/boys",
    "views": 50
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 30
-  },
-  {
    "path": "/playoffs/boys",
    "views": 30
   },
   {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 20
+   "path": "/scores/2026-10-31/boys",
+   "views": 30
   },
   {
-   "path": "/school/francis-lewis/2018/boys",
-   "views": 20
-  },
-  {
-   "path": "/game/511701/boys",
-   "views": 20
-  },
-  {
-   "path": "/scores/2026-11-07/boys",
+   "path": "/standings/boys",
    "views": 20
   },
   {
@@ -123,7 +106,11 @@
    "views": 20
   },
   {
-   "path": "/standings/boys",
+   "path": "/school/south-bronx/2026/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/francis-lewis/2018/boys",
    "views": 20
   },
   {
@@ -135,15 +122,7 @@
    "views": 10
   },
   {
-   "path": "/scores/2026-11-15/boys",
-   "views": 10
-  },
-  {
-   "path": "/school/francis-lewis/2020/boys",
-   "views": 10
-  },
-  {
-   "path": "/school/francis-lewis/2017/girls",
+   "path": "/player/blessed-eshun-south-bronx/boys",
    "views": 10
   },
   {
@@ -155,15 +134,31 @@
    "views": 10
   },
   {
-   "path": "/player/blessed-eshun-south-bronx/boys",
+   "path": "/school/h-e-r-o-high/2026/boys",
    "views": 10
   },
   {
-   "path": "/scores/2026-11-09/boys",
+   "path": "/player/salifu-suleman-ten-south-bronx/boys",
    "views": 10
   },
   {
-   "path": "/school/martin-l-king/2019/boys",
+   "path": "/scores/2026-11-15/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/francis-lewis/2022/girls",
+   "views": 10
+  },
+  {
+   "path": "/teams/boys",
+   "views": 10
+  },
+  {
+   "path": "/player/nexer-ramos-fortuna-south-bronx/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/martin-l-king/2022/boys",
    "views": 10
   }
  ]
