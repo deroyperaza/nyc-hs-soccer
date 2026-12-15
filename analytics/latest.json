@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-14T03:50:23Z",
+ "generated": "2026-12-15T10:09:16Z",
  "days": 30,
- "visits": 170,
- "pageviews": 650,
+ "visits": 160,
+ "pageviews": 380,
  "byDay": [
   {
-   "date": "2026-11-14",
-   "visits": 0,
-   "views": 220
-  },
-  {
    "date": "2026-11-15",
-   "visits": 10,
-   "views": 70
+   "visits": 0,
+   "views": 20
   },
   {
    "date": "2026-11-16",
@@ -83,7 +78,7 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 150
+   "views": 120
   },
   {
    "path": "/school/south-bronx/boys",
@@ -98,10 +93,6 @@
    "views": 30
   },
   {
-   "path": "/standings/boys",
-   "views": 20
-  },
-  {
    "path": "/school/stuyvesant/boys",
    "views": 20
   },
@@ -110,11 +101,23 @@
    "views": 20
   },
   {
-   "path": "/school/francis-lewis/2018/boys",
-   "views": 20
+   "path": "/teams/boys",
+   "views": 10
   },
   {
-   "path": "/school/martin-l-king/2020/boys",
+   "path": "/standings/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/murrow/boys",
+   "views": 10
+  },
+  {
+   "path": "/player/far-hane-djobo-south-bronx/boys",
+   "views": 10
+  },
+  {
+   "path": "/player/elizaiah-gomez-south-bronx/boys",
    "views": 10
   },
   {
@@ -122,15 +125,7 @@
    "views": 10
   },
   {
-   "path": "/player/blessed-eshun-south-bronx/boys",
-   "views": 10
-  },
-  {
    "path": "/game/511116/boys",
-   "views": 10
-  },
-  {
-   "path": "/school/brooklyn-tech/2026/boys",
    "views": 10
   },
   {
@@ -142,23 +137,11 @@
    "views": 10
   },
   {
-   "path": "/scores/2026-11-15/boys",
-   "views": 10
-  },
-  {
-   "path": "/school/francis-lewis/2022/girls",
-   "views": 10
-  },
-  {
-   "path": "/teams/boys",
-   "views": 10
-  },
-  {
    "path": "/player/nexer-ramos-fortuna-south-bronx/boys",
    "views": 10
   },
   {
-   "path": "/school/martin-l-king/2022/boys",
+   "path": "/player/blessed-eshun-south-bronx/boys",
    "views": 10
   }
  ]

@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-14T03:50:23Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-15T10:09:16Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 170 | 650 |
+| 30 days | 160 | 380 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,8 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-14 | 0 | 220 |
-| 2026-11-15 | 10 | 70 |
+| 2026-11-15 | 0 | 20 |
 | 2026-11-16 | 10 | 10 |
 | 2026-11-17 | 30 | 30 |
 | 2026-11-18 | 10 | 40 |
@@ -38,46 +37,43 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 150 | 23% |
-| /school/south-bronx/boys | 50 | 8% |
-| /playoffs/boys | 30 | 5% |
-| /scores/2026-10-31/boys | 30 | 5% |
-| /standings/boys | 20 | 3% |
-| /school/stuyvesant/boys | 20 | 3% |
-| /school/south-bronx/2026/boys | 20 | 3% |
-| /school/francis-lewis/2018/boys | 20 | 3% |
-| /school/martin-l-king/2020/boys | 10 | 2% |
-| /player/gibrill-conteh-south-bronx/boys | 10 | 2% |
-| /player/blessed-eshun-south-bronx/boys | 10 | 2% |
-| /game/511116/boys | 10 | 2% |
-| /school/brooklyn-tech/2026/boys | 10 | 2% |
-| /school/h-e-r-o-high/2026/boys | 10 | 2% |
-| /player/salifu-suleman-ten-south-bronx/boys | 10 | 2% |
-| /scores/2026-11-15/boys | 10 | 2% |
-| /school/francis-lewis/2022/girls | 10 | 2% |
-| /teams/boys | 10 | 2% |
-| /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 2% |
-| /school/martin-l-king/2022/boys | 10 | 2% |
+| / | 120 | 32% |
+| /school/south-bronx/boys | 50 | 13% |
+| /playoffs/boys | 30 | 8% |
+| /scores/2026-10-31/boys | 30 | 8% |
+| /school/stuyvesant/boys | 20 | 5% |
+| /school/south-bronx/2026/boys | 20 | 5% |
+| /teams/boys | 10 | 3% |
+| /standings/boys | 10 | 3% |
+| /school/murrow/boys | 10 | 3% |
+| /player/far-hane-djobo-south-bronx/boys | 10 | 3% |
+| /player/elizaiah-gomez-south-bronx/boys | 10 | 3% |
+| /player/gibrill-conteh-south-bronx/boys | 10 | 3% |
+| /game/511116/boys | 10 | 3% |
+| /school/h-e-r-o-high/2026/boys | 10 | 3% |
+| /player/salifu-suleman-ten-south-bronx/boys | 10 | 3% |
+| /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 3% |
+| /player/blessed-eshun-south-bronx/boys | 10 | 3% |
 
 ## Where people came from
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 480 | 74% |
-| (direct) | 150 | 23% |
-| www.google.com | 20 | 3% |
+| nychssoccer.com | 220 | 58% |
+| (direct) | 140 | 37% |
+| www.google.com | 20 | 5% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 640 | 98% |
-| DE | 10 | 2% |
+| US | 370 | 97% |
+| DE | 10 | 3% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| desktop | 360 | 55% |
-| mobile | 290 | 45% |
+| mobile | 260 | 68% |
+| desktop | 120 | 32% |
 
