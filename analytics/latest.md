@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-16T06:01:12Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-16T21:08:54Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
-| today | 0 | 0 | 
+| today | 0 | 10 | 
 | yesterday | 0 | 0 |
-| 30 days | 150 | 350 |
+| 30 days | 150 | 360 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -30,6 +30,7 @@ that is the number that means something.
 | 2026-12-05 | 10 | 40 |
 | 2026-12-06 | 0 | 10 |
 | 2026-12-08 | 20 | 30 |
+| 2026-12-16 | 0 | 10 |
 
 ## Most-read pages
 
@@ -37,11 +38,11 @@ that is the number that means something.
 |---|---:|---:|
 | / | 110 | 31% |
 | /school/south-bronx/boys | 50 | 14% |
-| /scores/2026-10-31/boys | 30 | 9% |
+| /scores/2026-10-31/boys | 30 | 8% |
+| /teams/boys | 20 | 6% |
 | /playoffs/boys | 20 | 6% |
 | /school/stuyvesant/boys | 20 | 6% |
 | /school/south-bronx/2026/boys | 20 | 6% |
-| /teams/boys | 10 | 3% |
 | /standings/boys | 10 | 3% |
 | /school/murrow/boys | 10 | 3% |
 | /player/far-hane-djobo-south-bronx/boys | 10 | 3% |
@@ -54,17 +55,23 @@ that is the number that means something.
 
 ## Where people came from
 
-_none_
+| referrer | views | share |
+|---|---:|---:|
+| nychssoccer.com | 210 | 58% |
+| (direct) | 130 | 36% |
+| www.google.com | 20 | 6% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 200 | 57% |
+| US | 350 | 97% |
+| DE | 10 | 3% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 200 | 57% |
+| mobile | 240 | 67% |
+| desktop | 120 | 33% |
 

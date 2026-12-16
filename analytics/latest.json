@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T06:01:12Z",
+ "generated": "2026-12-16T21:08:54Z",
  "days": 30,
  "visits": 150,
- "pageviews": 350,
+ "pageviews": 360,
  "byDay": [
   {
    "date": "2026-11-17",
@@ -63,6 +63,11 @@
    "date": "2026-12-08",
    "visits": 20,
    "views": 30
+  },
+  {
+   "date": "2026-12-16",
+   "visits": 0,
+   "views": 10
   }
  ],
  "topPaths": [
@@ -79,6 +84,10 @@
    "views": 30
   },
   {
+   "path": "/teams/boys",
+   "views": 20
+  },
+  {
    "path": "/playoffs/boys",
    "views": 20
   },
@@ -89,10 +98,6 @@
   {
    "path": "/school/south-bronx/2026/boys",
    "views": 20
-  },
-  {
-   "path": "/teams/boys",
-   "views": 10
   },
   {
    "path": "/standings/boys",
