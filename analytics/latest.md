@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-15T10:09:16Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-16T06:01:12Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 160 | 380 |
+| 30 days | 150 | 350 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,8 +18,6 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-15 | 0 | 20 |
-| 2026-11-16 | 10 | 10 |
 | 2026-11-17 | 30 | 30 |
 | 2026-11-18 | 10 | 40 |
 | 2026-11-19 | 0 | 50 |
@@ -37,19 +35,18 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 120 | 32% |
-| /school/south-bronx/boys | 50 | 13% |
-| /playoffs/boys | 30 | 8% |
-| /scores/2026-10-31/boys | 30 | 8% |
-| /school/stuyvesant/boys | 20 | 5% |
-| /school/south-bronx/2026/boys | 20 | 5% |
+| / | 110 | 31% |
+| /school/south-bronx/boys | 50 | 14% |
+| /scores/2026-10-31/boys | 30 | 9% |
+| /playoffs/boys | 20 | 6% |
+| /school/stuyvesant/boys | 20 | 6% |
+| /school/south-bronx/2026/boys | 20 | 6% |
 | /teams/boys | 10 | 3% |
 | /standings/boys | 10 | 3% |
 | /school/murrow/boys | 10 | 3% |
 | /player/far-hane-djobo-south-bronx/boys | 10 | 3% |
 | /player/elizaiah-gomez-south-bronx/boys | 10 | 3% |
 | /player/gibrill-conteh-south-bronx/boys | 10 | 3% |
-| /game/511116/boys | 10 | 3% |
 | /school/h-e-r-o-high/2026/boys | 10 | 3% |
 | /player/salifu-suleman-ten-south-bronx/boys | 10 | 3% |
 | /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 3% |
@@ -57,23 +54,17 @@ that is the number that means something.
 
 ## Where people came from
 
-| referrer | views | share |
-|---|---:|---:|
-| nychssoccer.com | 220 | 58% |
-| (direct) | 140 | 37% |
-| www.google.com | 20 | 5% |
+_none_
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 370 | 97% |
-| DE | 10 | 3% |
+| US | 200 | 57% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 260 | 68% |
-| desktop | 120 | 32% |
+| mobile | 200 | 57% |
 

@@ -1,19 +1,9 @@
 {
- "generated": "2026-12-15T10:09:16Z",
+ "generated": "2026-12-16T06:01:12Z",
  "days": 30,
- "visits": 160,
- "pageviews": 380,
+ "visits": 150,
+ "pageviews": 350,
  "byDay": [
-  {
-   "date": "2026-11-15",
-   "visits": 0,
-   "views": 20
-  },
-  {
-   "date": "2026-11-16",
-   "visits": 10,
-   "views": 10
-  },
   {
    "date": "2026-11-17",
    "visits": 30,
@@ -78,19 +68,19 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 120
+   "views": 110
   },
   {
    "path": "/school/south-bronx/boys",
    "views": 50
   },
   {
-   "path": "/playoffs/boys",
+   "path": "/scores/2026-10-31/boys",
    "views": 30
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 30
+   "path": "/playoffs/boys",
+   "views": 20
   },
   {
    "path": "/school/stuyvesant/boys",
@@ -122,10 +112,6 @@
   },
   {
    "path": "/player/gibrill-conteh-south-bronx/boys",
-   "views": 10
-  },
-  {
-   "path": "/game/511116/boys",
    "views": 10
   },
   {
