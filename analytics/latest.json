@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T07:46:23Z",
+ "generated": "2026-12-17T17:58:51Z",
  "days": 30,
- "visits": 140,
- "pageviews": 350,
+ "visits": 130,
+ "pageviews": 340,
  "byDay": [
   {
    "date": "2026-11-17",
-   "visits": 20,
-   "views": 20
+   "visits": 10,
+   "views": 10
   },
   {
    "date": "2026-11-18",
@@ -73,7 +73,7 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 100
+   "views": 90
   },
   {
    "path": "/school/south-bronx/boys",
