@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-16T21:08:54Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-17T07:46:23Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
-| today | 0 | 10 | 
-| yesterday | 0 | 0 |
-| 30 days | 150 | 360 |
+| today | 0 | 0 | 
+| yesterday | 0 | 10 |
+| 30 days | 140 | 350 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,7 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-17 | 30 | 30 |
+| 2026-11-17 | 20 | 20 |
 | 2026-11-18 | 10 | 40 |
 | 2026-11-19 | 0 | 50 |
 | 2026-11-20 | 10 | 10 |
@@ -36,9 +36,9 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 110 | 31% |
+| / | 100 | 29% |
 | /school/south-bronx/boys | 50 | 14% |
-| /scores/2026-10-31/boys | 30 | 8% |
+| /scores/2026-10-31/boys | 30 | 9% |
 | /teams/boys | 20 | 6% |
 | /playoffs/boys | 20 | 6% |
 | /school/stuyvesant/boys | 20 | 6% |
@@ -57,21 +57,20 @@ that is the number that means something.
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 210 | 58% |
-| (direct) | 130 | 36% |
+| nychssoccer.com | 210 | 60% |
+| (direct) | 120 | 34% |
 | www.google.com | 20 | 6% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 350 | 97% |
-| DE | 10 | 3% |
+| US | 350 | 100% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 240 | 67% |
-| desktop | 120 | 33% |
+| mobile | 240 | 69% |
+| desktop | 110 | 31% |
 
