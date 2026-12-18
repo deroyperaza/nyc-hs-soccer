@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-18T08:57:57Z",
+ "generated": "2026-12-18T17:46:38Z",
  "days": 30,
- "visits": 120,
- "pageviews": 330,
+ "visits": 110,
+ "pageviews": 290,
  "byDay": [
-  {
-   "date": "2026-11-18",
-   "visits": 10,
-   "views": 40
-  },
   {
    "date": "2026-11-19",
    "visits": 0,
@@ -68,11 +63,11 @@
  "topPaths": [
   {
    "path": "/",
-   "views": 80
+   "views": 70
   },
   {
    "path": "/school/south-bronx/boys",
-   "views": 50
+   "views": 40
   },
   {
    "path": "/scores/2026-10-31/boys",
@@ -80,10 +75,6 @@
   },
   {
    "path": "/teams/boys",
-   "views": 20
-  },
-  {
-   "path": "/playoffs/boys",
    "views": 20
   },
   {
@@ -99,7 +90,7 @@
    "views": 10
   },
   {
-   "path": "/school/murrow/boys",
+   "path": "/playoffs/boys",
    "views": 10
   },
   {

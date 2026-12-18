@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-18T08:57:57Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-18T17:46:38Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 120 | 330 |
+| 30 days | 110 | 290 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,6 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-18 | 10 | 40 |
 | 2026-11-19 | 0 | 50 |
 | 2026-11-20 | 10 | 10 |
 | 2026-11-25 | 0 | 10 |
@@ -35,15 +34,14 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 80 | 24% |
-| /school/south-bronx/boys | 50 | 15% |
-| /scores/2026-10-31/boys | 30 | 9% |
-| /teams/boys | 20 | 6% |
-| /playoffs/boys | 20 | 6% |
-| /school/stuyvesant/boys | 20 | 6% |
-| /school/south-bronx/2026/boys | 20 | 6% |
+| / | 70 | 24% |
+| /school/south-bronx/boys | 40 | 14% |
+| /scores/2026-10-31/boys | 30 | 10% |
+| /teams/boys | 20 | 7% |
+| /school/stuyvesant/boys | 20 | 7% |
+| /school/south-bronx/2026/boys | 20 | 7% |
 | /standings/boys | 10 | 3% |
-| /school/murrow/boys | 10 | 3% |
+| /playoffs/boys | 10 | 3% |
 | /player/far-hane-djobo-south-bronx/boys | 10 | 3% |
 | /player/elizaiah-gomez-south-bronx/boys | 10 | 3% |
 | /player/gibrill-conteh-south-bronx/boys | 10 | 3% |
@@ -56,20 +54,20 @@ that is the number that means something.
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 210 | 64% |
-| (direct) | 100 | 30% |
-| www.google.com | 20 | 6% |
+| nychssoccer.com | 180 | 62% |
+| (direct) | 90 | 31% |
+| www.google.com | 20 | 7% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 330 | 100% |
+| US | 290 | 100% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 240 | 73% |
-| desktop | 90 | 27% |
+| mobile | 210 | 72% |
+| desktop | 80 | 28% |
 
