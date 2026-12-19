@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-18T17:46:38Z",
+ "generated": "2026-12-19T02:48:45Z",
  "days": 30,
  "visits": 110,
- "pageviews": 290,
+ "pageviews": 240,
  "byDay": [
-  {
-   "date": "2026-11-19",
-   "visits": 0,
-   "views": 50
-  },
   {
    "date": "2026-11-20",
    "visits": 10,
@@ -82,23 +77,7 @@
    "views": 20
   },
   {
-   "path": "/school/south-bronx/2026/boys",
-   "views": 20
-  },
-  {
    "path": "/standings/boys",
-   "views": 10
-  },
-  {
-   "path": "/playoffs/boys",
-   "views": 10
-  },
-  {
-   "path": "/player/far-hane-djobo-south-bronx/boys",
-   "views": 10
-  },
-  {
-   "path": "/player/elizaiah-gomez-south-bronx/boys",
    "views": 10
   },
   {
@@ -110,11 +89,11 @@
    "views": 10
   },
   {
-   "path": "/player/salifu-suleman-ten-south-bronx/boys",
+   "path": "/player/nexer-ramos-fortuna-south-bronx/boys",
    "views": 10
   },
   {
-   "path": "/player/nexer-ramos-fortuna-south-bronx/boys",
+   "path": "/school/south-bronx/2026/boys",
    "views": 10
   },
   {
