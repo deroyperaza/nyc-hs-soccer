@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-20T08:08:46Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-20T17:23:59Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 110 | 240 |
+| 30 days | 100 | 230 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,6 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-20 | 10 | 10 |
 | 2026-11-25 | 0 | 10 |
 | 2026-11-28 | 30 | 30 |
 | 2026-12-01 | 10 | 10 |
@@ -33,11 +32,11 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 70 | 29% |
+| / | 60 | 26% |
 | /school/south-bronx/boys | 40 | 17% |
-| /scores/2026-10-31/boys | 30 | 12% |
-| /teams/boys | 20 | 8% |
-| /school/stuyvesant/boys | 20 | 8% |
+| /scores/2026-10-31/boys | 30 | 13% |
+| /teams/boys | 20 | 9% |
+| /school/stuyvesant/boys | 20 | 9% |
 | /standings/boys | 10 | 4% |
 | /player/gibrill-conteh-south-bronx/boys | 10 | 4% |
 | /school/h-e-r-o-high/2026/boys | 10 | 4% |
@@ -49,20 +48,20 @@ that is the number that means something.
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 130 | 54% |
-| (direct) | 90 | 38% |
-| www.google.com | 20 | 8% |
+| nychssoccer.com | 130 | 57% |
+| (direct) | 80 | 35% |
+| www.google.com | 20 | 9% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 240 | 100% |
+| US | 230 | 100% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 160 | 67% |
-| desktop | 80 | 33% |
+| mobile | 160 | 70% |
+| desktop | 70 | 30% |
 
