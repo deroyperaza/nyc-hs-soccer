@@ -1,14 +1,9 @@
 {
- "generated": "2026-12-25T06:17:10Z",
+ "generated": "2026-12-25T18:46:57Z",
  "days": 30,
  "visits": 100,
- "pageviews": 230,
+ "pageviews": 220,
  "byDay": [
-  {
-   "date": "2026-11-25",
-   "visits": 0,
-   "views": 10
-  },
   {
    "date": "2026-11-28",
    "visits": 30,
@@ -60,11 +55,11 @@
    "views": 40
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 30
+   "path": "/teams/boys",
+   "views": 20
   },
   {
-   "path": "/teams/boys",
+   "path": "/scores/2026-10-31/boys",
    "views": 20
   },
   {

@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-25T06:17:10Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-25T18:46:57Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 100 | 230 |
+| 30 days | 100 | 220 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,6 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-11-25 | 0 | 10 |
 | 2026-11-28 | 30 | 30 |
 | 2026-12-01 | 10 | 10 |
 | 2026-12-03 | 20 | 80 |
@@ -32,36 +31,36 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 60 | 26% |
-| /school/south-bronx/boys | 40 | 17% |
-| /scores/2026-10-31/boys | 30 | 13% |
+| / | 60 | 27% |
+| /school/south-bronx/boys | 40 | 18% |
 | /teams/boys | 20 | 9% |
+| /scores/2026-10-31/boys | 20 | 9% |
 | /school/stuyvesant/boys | 20 | 9% |
-| /standings/boys | 10 | 4% |
-| /player/gibrill-conteh-south-bronx/boys | 10 | 4% |
-| /school/h-e-r-o-high/2026/boys | 10 | 4% |
-| /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 4% |
-| /school/south-bronx/2026/boys | 10 | 4% |
-| /player/blessed-eshun-south-bronx/boys | 10 | 4% |
+| /standings/boys | 10 | 5% |
+| /player/gibrill-conteh-south-bronx/boys | 10 | 5% |
+| /school/h-e-r-o-high/2026/boys | 10 | 5% |
+| /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 5% |
+| /school/south-bronx/2026/boys | 10 | 5% |
+| /player/blessed-eshun-south-bronx/boys | 10 | 5% |
 
 ## Where people came from
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 130 | 57% |
-| (direct) | 80 | 35% |
+| nychssoccer.com | 120 | 55% |
+| (direct) | 80 | 36% |
 | www.google.com | 20 | 9% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 230 | 100% |
+| US | 220 | 100% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 160 | 70% |
-| desktop | 70 | 30% |
+| mobile | 150 | 68% |
+| desktop | 70 | 32% |
 
