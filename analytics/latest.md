@@ -1,6 +1,6 @@
 # Traffic
 
-_2026-12-28T03:30:57Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-28T12:20:08Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
@@ -47,8 +47,9 @@ that is the number that means something.
 
 | referrer | views | share |
 |---|---:|---:|
-| (direct) | 100 | 48% |
-| nychssoccer.com | 100 | 48% |
+| nychssoccer.com | 120 | 57% |
+| (direct) | 80 | 38% |
+| www.google.com | 10 | 5% |
 
 ## Countries
 
@@ -60,5 +61,6 @@ that is the number that means something.
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 200 | 95% |
+| mobile | 140 | 67% |
+| desktop | 70 | 33% |
 
