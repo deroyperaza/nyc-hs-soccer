@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T22:32:45Z",
+ "generated": "2026-12-29T10:57:37Z",
  "days": 30,
- "visits": 70,
- "pageviews": 190,
+ "visits": 80,
+ "pageviews": 200,
  "byDay": [
   {
    "date": "2026-12-01",
@@ -38,6 +38,11 @@
    "date": "2026-12-16",
    "visits": 0,
    "views": 10
+  },
+  {
+   "date": "2026-12-29",
+   "visits": 10,
+   "views": 10
   }
  ],
  "topPaths": [
@@ -63,6 +68,10 @@
   },
   {
    "path": "/standings/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/stuyvesant/2004/boys",
    "views": 10
   },
   {
