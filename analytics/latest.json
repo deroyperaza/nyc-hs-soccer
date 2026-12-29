@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T10:57:37Z",
+ "generated": "2026-12-29T20:02:56Z",
  "days": 30,
- "visits": 80,
- "pageviews": 200,
+ "visits": 90,
+ "pageviews": 290,
  "byDay": [
   {
    "date": "2026-12-01",
@@ -41,8 +41,8 @@
   },
   {
    "date": "2026-12-29",
-   "visits": 10,
-   "views": 10
+   "visits": 20,
+   "views": 100
   }
  ],
  "topPaths": [
@@ -59,7 +59,15 @@
    "views": 20
   },
   {
+   "path": "/game/502704/boys",
+   "views": 20
+  },
+  {
    "path": "/scores/2026-10-31/boys",
+   "views": 20
+  },
+  {
+   "path": "/player/gibrill-conteh-south-bronx/boys",
    "views": 20
   },
   {
@@ -67,7 +75,15 @@
    "views": 20
   },
   {
+   "path": "/school/south-bronx/2026/boys",
+   "views": 20
+  },
+  {
    "path": "/standings/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/south-bronx/2022/boys",
    "views": 10
   },
   {
@@ -75,7 +91,11 @@
    "views": 10
   },
   {
-   "path": "/player/gibrill-conteh-south-bronx/boys",
+   "path": "/school/south-bronx/2023/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/south-bronx/2025/boys",
    "views": 10
   },
   {
@@ -87,7 +107,11 @@
    "views": 10
   },
   {
-   "path": "/school/south-bronx/2026/boys",
+   "path": "/school/south-bronx/2024/boys",
+   "views": 10
+  },
+  {
+   "path": "/school/martin-l-king/boys",
    "views": 10
   },
   {
