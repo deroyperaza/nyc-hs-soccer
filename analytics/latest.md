@@ -1,12 +1,12 @@
 # Traffic
 
-_2026-12-31T07:59:43Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-31T19:55:20Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
 | yesterday | 0 | 0 |
-| 30 days | 90 | 290 |
+| 30 days | 80 | 280 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
 around, and each rewrite is a beacon. Visits counts one per arrival, so
@@ -18,7 +18,6 @@ that is the number that means something.
 
 | date | visits | pageviews |
 |---|---:|---:|
-| 2026-12-01 | 10 | 10 |
 | 2026-12-03 | 20 | 80 |
 | 2026-12-04 | 10 | 10 |
 | 2026-12-05 | 10 | 40 |
@@ -31,43 +30,43 @@ that is the number that means something.
 
 | path | views | share |
 |---|---:|---:|
-| / | 40 | 14% |
-| /school/south-bronx/boys | 30 | 10% |
+| /school/south-bronx/boys | 30 | 11% |
+| / | 30 | 11% |
 | /teams/boys | 20 | 7% |
 | /game/502704/boys | 20 | 7% |
 | /scores/2026-10-31/boys | 20 | 7% |
 | /player/gibrill-conteh-south-bronx/boys | 20 | 7% |
 | /school/stuyvesant/boys | 20 | 7% |
 | /school/south-bronx/2026/boys | 20 | 7% |
-| /standings/boys | 10 | 3% |
-| /school/south-bronx/2022/boys | 10 | 3% |
-| /school/stuyvesant/2004/boys | 10 | 3% |
-| /school/south-bronx/2023/boys | 10 | 3% |
-| /school/south-bronx/2025/boys | 10 | 3% |
-| /school/h-e-r-o-high/2026/boys | 10 | 3% |
-| /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 3% |
-| /school/south-bronx/2024/boys | 10 | 3% |
-| /school/martin-l-king/boys | 10 | 3% |
-| /player/blessed-eshun-south-bronx/boys | 10 | 3% |
+| /standings/boys | 10 | 4% |
+| /school/south-bronx/2022/boys | 10 | 4% |
+| /school/stuyvesant/2004/boys | 10 | 4% |
+| /school/south-bronx/2023/boys | 10 | 4% |
+| /school/south-bronx/2025/boys | 10 | 4% |
+| /school/h-e-r-o-high/2026/boys | 10 | 4% |
+| /player/nexer-ramos-fortuna-south-bronx/boys | 10 | 4% |
+| /school/south-bronx/2024/boys | 10 | 4% |
+| /school/martin-l-king/boys | 10 | 4% |
+| /player/blessed-eshun-south-bronx/boys | 10 | 4% |
 
 ## Where people came from
 
 | referrer | views | share |
 |---|---:|---:|
-| nychssoccer.com | 200 | 69% |
-| (direct) | 90 | 31% |
+| nychssoccer.com | 200 | 71% |
+| (direct) | 80 | 29% |
 
 ## Countries
 
 | country | views | share |
 |---|---:|---:|
-| US | 260 | 90% |
-| GB | 30 | 10% |
+| US | 250 | 89% |
+| GB | 30 | 11% |
 
 ## Devices
 
 | device | views | share |
 |---|---:|---:|
-| mobile | 230 | 79% |
-| desktop | 60 | 21% |
+| mobile | 230 | 82% |
+| desktop | 50 | 18% |
 
