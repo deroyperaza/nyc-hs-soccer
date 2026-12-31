@@ -1,11 +1,11 @@
 # Traffic
 
-_2026-12-30T19:37:43Z, last 30 days. Cloudflare Web Analytics, cookieless._
+_2026-12-31T07:59:43Z, last 30 days. Cloudflare Web Analytics, cookieless._
 
 | | visits | pageviews |
 |---|---:|---:|
 | today | 0 | 0 | 
-| yesterday | 20 | 100 |
+| yesterday | 0 | 0 |
 | 30 days | 90 | 290 |
 
 Pageviews run roughly double: the app rewrites its own URL as you move
