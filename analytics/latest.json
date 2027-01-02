@@ -1,14 +1,9 @@
 {
- "generated": "2027-01-01T19:56:19Z",
+ "generated": "2027-01-02T07:50:17Z",
  "days": 30,
- "visits": 80,
- "pageviews": 280,
+ "visits": 60,
+ "pageviews": 200,
  "byDay": [
-  {
-   "date": "2026-12-03",
-   "visits": 20,
-   "views": 80
-  },
   {
    "date": "2026-12-04",
    "visits": 10,
@@ -42,14 +37,6 @@
  ],
  "topPaths": [
   {
-   "path": "/school/south-bronx/boys",
-   "views": 30
-  },
-  {
-   "path": "/",
-   "views": 30
-  },
-  {
    "path": "/teams/boys",
    "views": 20
   },
@@ -58,19 +45,19 @@
    "views": 20
   },
   {
-   "path": "/scores/2026-10-31/boys",
-   "views": 20
-  },
-  {
-   "path": "/player/gibrill-conteh-south-bronx/boys",
-   "views": 20
-  },
-  {
    "path": "/school/stuyvesant/boys",
    "views": 20
   },
   {
    "path": "/school/south-bronx/2026/boys",
+   "views": 20
+  },
+  {
+   "path": "/school/south-bronx/boys",
+   "views": 20
+  },
+  {
+   "path": "/",
    "views": 20
   },
   {
@@ -86,6 +73,10 @@
    "views": 10
   },
   {
+   "path": "/player/gibrill-conteh-south-bronx/boys",
+   "views": 10
+  },
+  {
    "path": "/school/south-bronx/2023/boys",
    "views": 10
   },
@@ -94,23 +85,11 @@
    "views": 10
   },
   {
-   "path": "/school/h-e-r-o-high/2026/boys",
-   "views": 10
-  },
-  {
-   "path": "/player/nexer-ramos-fortuna-south-bronx/boys",
-   "views": 10
-  },
-  {
    "path": "/school/south-bronx/2024/boys",
    "views": 10
   },
   {
    "path": "/school/martin-l-king/boys",
-   "views": 10
-  },
-  {
-   "path": "/player/blessed-eshun-south-bronx/boys",
    "views": 10
   }
  ]
